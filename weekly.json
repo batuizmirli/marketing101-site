@@ -1,0 +1,380 @@
+{
+ "version": 1,
+ "cases": [
+  {
+   "id": "w01",
+   "date": "2026-12-21",
+   "skill": "copy",
+   "kicker": {
+    "en": "2007 · A presidential campaign",
+    "tr": "2007 · Bir başkanlık kampanyası"
+   },
+   "title": {
+    "en": "The $60 million button",
+    "tr": "60 milyon dolarlık düğme"
+   },
+   "setup": {
+    "en": "A presidential campaign's landing page asks visitors for an email address. Every address is a future donor and volunteer. The analytics director wants to test the button text. The staff have opinions; nobody has data.",
+    "tr": "Bir başkanlık kampanyasının açılış sayfası ziyaretçiden e-posta adresi istiyor. Her adres gelecekte bir bağışçı ve gönüllü demek. Analitik direktörü düğmenin yazısını test etmek istiyor. Ekipte herkesin bir fikri var; kimsenin verisi yok."
+   },
+   "question": {
+    "en": "Which button gets the most sign-ups?",
+    "tr": "Hangi düğme en çok kaydı getirir?"
+   },
+   "options": [
+    {
+     "en": "Sign Up Now",
+     "tr": "Sign Up Now (Hemen kaydol)"
+    },
+    {
+     "en": "Join Us Now",
+     "tr": "Join Us Now (Bize katıl)"
+    },
+    {
+     "en": "Learn More",
+     "tr": "Learn More (Daha fazla bilgi)"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "The Obama campaign tested them all. “Learn More” won.",
+    "tr": "Obama kampanyası hepsini test etti. “Learn More” kazandı."
+   },
+   "result": {
+    "en": "Against the original button, “Learn More” raised sign-ups by 18.6%. “Join Us Now” managed 1.37%, and “Sign Up Now” lost 2.38%. Paired with a family photo, which beat every video including the staff's favourite, the winning page signed up 11.6% of visitors against 8.26%: a 40.6% lift. The team estimated that as 2.88 million more email addresses and about $60 million in donations.",
+    "tr": "Özgün düğmeye göre “Learn More” kayıtları %18,6 artırdı. “Join Us Now” %1,37'de kaldı, “Sign Up Now” %2,38 kaybettirdi. Ekibin en sevdiği dahil bütün videoları yenen bir aile fotoğrafıyla birleşince kazanan sayfa ziyaretçilerin %11,6'sını kaydetti; özgün sayfada bu %8,26'ydı: %40,6 artış. Ekip bunun 2,88 milyon ek e-posta adresi ve yaklaşık 60 milyon dolar bağış anlamına geldiğini hesapladı."
+   },
+   "lesson": {
+    "en": "The button that asked for the least got the most. Someone who has just arrived is not ready to sign up; they are ready to find out more. And the staff's favourite lost: an opinion is not a result.",
+    "tr": "En az şeyi isteyen düğme en çoğunu aldı. Sayfaya yeni gelen biri kaydolmaya hazır değildir; daha fazlasını öğrenmeye hazırdır. Ekibin favorisi de kaybetti: görüş, sonuç değildir."
+   },
+   "caveat": {
+    "en": "The $60 million is the team's own extrapolation (extra addresses times the average donation), not a measured figure.",
+    "tr": "60 milyon dolar ekibin kendi tahminidir (ek adres sayısı çarpı ortalama bağış), ölçülmüş bir rakam değil."
+   },
+   "source": "Dan Siroker, Optimizely blog (2010)",
+   "url": "https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/"
+  },
+  {
+   "id": "w02",
+   "date": "2026-12-28",
+   "skill": "conversion",
+   "kicker": {
+    "en": "2009 · A large online store",
+    "tr": "2009 · Büyük bir internet mağazası"
+   },
+   "title": {
+    "en": "The $300 million button",
+    "tr": "300 milyon dolarlık düğme"
+   },
+   "setup": {
+    "en": "A shopper fills the cart and presses Checkout. Before paying they meet a form: email, password, and two buttons, Login and Register. The designers meant it as a favour: register once, buy faster next time. Some first-time shoppers stop right there.",
+    "tr": "Müşteri sepeti dolduruyor, Ödeme'ye basıyor. Ödemeden önce karşısına bir form çıkıyor: e-posta, şifre ve iki düğme, Giriş ve Kayıt Ol. Tasarımcılar bunu iyilik olsun diye koymuş: bir kez kaydol, sonra hızlı al. İlk kez alışveriş yapanların bir kısmı tam orada duruyor."
+   },
+   "question": {
+    "en": "What do you do with the form?",
+    "tr": "Bu formu ne yaparsın?"
+   },
+   "options": [
+    {
+     "en": "Keep it, and add a line explaining why registering saves time",
+     "tr": "Kalsın; kaydolmanın neden zaman kazandırdığını anlatan bir satır ekle"
+    },
+    {
+     "en": "Replace Register with Continue, and say no account is needed to buy",
+     "tr": "Kayıt Ol yerine Devam yaz; almak için hesap gerekmediğini söyle"
+    },
+    {
+     "en": "Keep it, and offer a discount on the first order for registering",
+     "tr": "Kalsın; kaydolana ilk siparişte indirim ver"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "They replaced the Register button with Continue and added a message: you do not need an account to buy.",
+    "tr": "Kayıt Ol düğmesinin yerine Devam koydular ve bir mesaj eklediler: almak için hesap açman gerekmiyor."
+   },
+   "result": {
+    "en": "The number of customers completing a purchase rose 45%. That was an extra $15 million in the first month and $300 million in the first year. First-time buyers had resented being made to register before they could pay.",
+    "tr": "Satın almayı tamamlayan müşteri sayısı %45 arttı. Bu, ilk ayda 15 milyon, ilk yılda 300 milyon dolar ek gelir demekti. İlk kez alanlar, ödeyebilmek için önce kaydolmaya zorlanmaktan rahatsızdı."
+   },
+   "lesson": {
+    "en": "Every step between a ready buyer and the payment is a place to lose them. Ask for the relationship after the sale, not before it.",
+    "tr": "Almaya hazır müşteri ile ödeme arasındaki her adım, onu kaybedebileceğin bir yerdir. İlişkiyi satıştan önce değil, sonra iste."
+   },
+   "caveat": {
+    "en": "The retailer is anonymous and the figures come from the consultant who made the change, so they cannot be checked independently.",
+    "tr": "Mağazanın adı verilmiyor ve rakamlar değişikliği yapan danışmandan geliyor; bağımsız olarak doğrulanamaz."
+   },
+   "source": "Jared Spool, The $300 Million Button (2009)",
+   "url": "https://articles.centercentre.com/three_hund_million_button/"
+  },
+  {
+   "id": "w03",
+   "date": "2027-01-04",
+   "skill": "offer",
+   "kicker": {
+    "en": "2000 · A California grocery store",
+    "tr": "2000 · Kaliforniya'da bir market"
+   },
+   "title": {
+    "en": "Twenty-four jams",
+    "tr": "Yirmi dört reçel"
+   },
+   "setup": {
+    "en": "An upscale grocery store sets up a jam tasting table on two Saturdays. One Saturday it offers 24 flavours. The other Saturday, 6. Researchers count who stops and who buys.",
+    "tr": "Seçkin bir market iki cumartesi reçel tadım masası kuruyor. Bir cumartesi 24 çeşit sunuyor, öbür cumartesi 6. Araştırmacılar kimin durduğunu ve kimin aldığını sayıyor."
+   },
+   "question": {
+    "en": "Which table sells more jam?",
+    "tr": "Hangi masa daha çok reçel satar?"
+   },
+   "options": [
+    {
+     "en": "24 flavours: more people stop, so more people buy",
+     "tr": "24 çeşit: daha çok kişi durur, daha çok kişi alır"
+    },
+    {
+     "en": "6 flavours: fewer stop, but far more of them buy",
+     "tr": "6 çeşit: daha az kişi durur ama duranların çok daha fazlası alır"
+    },
+    {
+     "en": "About the same: people who want jam buy jam",
+     "tr": "Aşağı yukarı aynı: reçel isteyen reçel alır"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "The small table won, by a distance.",
+    "tr": "Küçük masa açık farkla kazandı."
+   },
+   "result": {
+    "en": "The big display did draw the crowd: 60% of passers-by stopped, against 40% at the small one. But of those who stopped at 24 jams, 3% bought (4 of 145). At 6 jams, nearly 30% bought (31 of 104).",
+    "tr": "Büyük masa kalabalığı çekti: geçenlerin %60'ı durdu, küçük masada %40'ı. Ama 24 reçelin önünde duranların %3'ü aldı (145 kişiden 4'ü). 6 reçelde ise yaklaşık %30'u aldı (104 kişiden 31'i)."
+   },
+   "lesson": {
+    "en": "Attention and sales are different numbers. A big range pulls people in and can leave them unable to choose. Count the sale, not the crowd.",
+    "tr": "İlgi ile satış ayrı sayılardır. Geniş çeşit insanı çeker, sonra seçemez halde bırakabilir. Kalabalığı değil, satışı say."
+   },
+   "caveat": {
+    "en": "One store, two Saturdays, and the effect is disputed: a 2010 review pooling 50 choice experiments found an average effect close to zero. Take it as a reason to test your own range, not as a law.",
+    "tr": "Tek market, iki cumartesi; üstelik etki tartışmalı: 50 seçim deneyini bir araya getiren 2010 tarihli bir derleme ortalama etkiyi sıfıra yakın buldu. Bunu bir yasa gibi değil, kendi çeşit sayını test etmek için bir neden olarak al."
+   },
+   "source": "Iyengar & Lepper, Journal of Personality and Social Psychology (2000)",
+   "url": "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf"
+  },
+  {
+   "id": "w04",
+   "date": "2027-01-11",
+   "skill": "proof",
+   "kicker": {
+    "en": "2008 · A hotel bathroom",
+    "tr": "2008 · Bir otel banyosu"
+   },
+   "title": {
+    "en": "The towel card",
+    "tr": "Havlu kartı"
+   },
+   "setup": {
+    "en": "A hotel wants guests to reuse their towels. The usual bathroom card asks them to help save the environment. Researchers get permission to try other wordings and count the towels.",
+    "tr": "Bir otel, misafirlerin havlularını yeniden kullanmasını istiyor. Banyodaki alışıldık kart çevreyi korumaya yardım etmelerini rica ediyor. Araştırmacılar başka ifadeleri denemek ve havluları saymak için izin alıyor."
+   },
+   "question": {
+    "en": "Which card gets the most towels reused?",
+    "tr": "Hangi kart en çok havluyu yeniden kullandırır?"
+   },
+   "options": [
+    {
+     "en": "A card asking guests to help save the environment",
+     "tr": "Misafirlerden çevreyi korumaya yardım etmelerini isteyen kart"
+    },
+    {
+     "en": "A card saying almost 75% of the hotel's guests reuse their towels",
+     "tr": "Otel misafirlerinin neredeyse %75'inin havlusunu yeniden kullandığını söyleyen kart"
+    },
+    {
+     "en": "A card saying almost 75% of guests who stayed in this very room reused theirs",
+     "tr": "Tam bu odada kalan misafirlerin neredeyse %75'inin havlusunu yeniden kullandığını söyleyen kart"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "The most specific card won: the one about the people who had stayed in that same room.",
+    "tr": "En özel kart kazandı: o odada daha önce kalanlardan söz eden kart."
+   },
+   "result": {
+    "en": "In the first experiment the environmental card got 35.1% of guests to reuse towels and the “fellow guests” card got 44.1%. In the second, larger experiment the “this room” card reached 49.3%, against 37.2% for the standard card.",
+    "tr": "İlk deneyde çevre kartı misafirlerin %35,1'ine, “diğer misafirler” kartı %44,1'ine havlusunu yeniden kullandırdı. Daha büyük ikinci deneyde “bu oda” kartı %49,3'e ulaştı; standart kart %37,2'de kaldı."
+   },
+   "lesson": {
+    "en": "People do what people like them do, and “like them” can be as narrow as “stood where I am standing”. Proof works best when it is about someone in the reader's exact situation.",
+    "tr": "İnsanlar kendine benzeyenlerin yaptığını yapar; “benzeyen” de “benim durduğum yerde durmuş olan” kadar dar olabilir. Kanıt, okurla tam aynı durumdaki biri hakkındaysa en iyi çalışır."
+   },
+   "caveat": {
+    "en": "The first experiment is only just statistically significant (433 guests, p = .05).",
+    "tr": "İlk deney istatistiksel olarak sınırda anlamlı (433 misafir, p = 0,05)."
+   },
+   "source": "Goldstein, Cialdini & Griskevicius, Journal of Consumer Research (2008)",
+   "url": "https://assets.csom.umn.edu/assets/118359.pdf"
+  },
+  {
+   "id": "w05",
+   "date": "2027-01-18",
+   "skill": "conversion",
+   "kicker": {
+    "en": "2012 · A search engine",
+    "tr": "2012 · Bir arama motoru"
+   },
+   "title": {
+    "en": "The idea nobody wanted",
+    "tr": "Kimsenin istemediği fikir"
+   },
+   "setup": {
+    "en": "An employee at a search engine suggests a small change to how ads are shown: make the ad's headline longer by joining it to the first line of text beneath it. Nobody thinks it matters. It sits in the backlog for more than six months.",
+    "tr": "Bir arama motorunda bir çalışan, reklamların gösterimi için küçük bir değişiklik öneriyor: reklam başlığını, altındaki ilk satırla birleştirip uzatmak. Kimse önemli bulmuyor. Fikir altı aydan uzun süre iş listesinde bekliyor."
+   },
+   "question": {
+    "en": "What do you do with it?",
+    "tr": "Bu fikri ne yaparsın?"
+   },
+   "options": [
+    {
+     "en": "Drop it: it was ranked low for a reason",
+     "tr": "Bırak: düşük öncelik verilmesinin bir nedeni vardır"
+    },
+    {
+     "en": "Launch it for everyone: it is small and harmless",
+     "tr": "Herkese aç: küçük ve zararsız"
+    },
+    {
+     "en": "Run it as a test on a slice of users and read the numbers",
+     "tr": "Kullanıcıların bir diliminde test et ve sayılara bak"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "At Bing, someone finally ran it as an experiment.",
+    "tr": "Bing'de biri sonunda bunu bir deney olarak çalıştırdı."
+   },
+   "result": {
+    "en": "Revenue rose 12%, worth over $100 million a year in the United States alone. The result was repeated several times to be sure. Nobody had predicted it.",
+    "tr": "Gelir %12 arttı; yalnızca ABD'de yılda 100 milyon dolardan fazla. Emin olmak için sonuç birkaç kez tekrarlandı. Bunu kimse öngörmemişti."
+   },
+   "lesson": {
+    "en": "Nobody, experts included, can rank ideas by looking at them. When a test is cheap, run it: the backlog is full of winners that look like chores.",
+    "tr": "Uzmanlar dahil kimse, fikirlere bakarak onları sıralayamaz. Test ucuzsa yap: iş listesi, angarya gibi görünen kazananlarla doludur."
+   },
+   "caveat": null,
+   "source": "Kohavi & Thomke, Harvard Business Review (2017)",
+   "url": "https://hbr.org/2017/09/the-surprising-power-of-online-experiments"
+  },
+  {
+   "id": "w06",
+   "date": "2027-01-25",
+   "skill": "offer",
+   "kicker": {
+    "en": "2004 · An online store",
+    "tr": "2004 · Bir internet mağazası"
+   },
+   "title": {
+    "en": "The right moment",
+    "tr": "Doğru an"
+   },
+   "setup": {
+    "en": "An online store promotes its own credit card in the most visible slot it has: the top of the home page. A team proposes a different place for the offer.",
+    "tr": "Bir internet mağazası kendi kredi kartını elindeki en görünür yerde tanıtıyor: ana sayfanın en üstünde. Bir ekip teklif için başka bir yer öneriyor."
+   },
+   "question": {
+    "en": "Where does the offer go?",
+    "tr": "Teklif nereye konur?"
+   },
+   "options": [
+    {
+     "en": "It stays on the home page, with a bigger sign-up bonus",
+     "tr": "Ana sayfada kalır, kayıt ödülü büyütülür"
+    },
+    {
+     "en": "On the shopping-cart page, showing the saving on the items in the cart",
+     "tr": "Sepet sayfasına; sepetteki ürünlerde sağlayacağı tasarrufu göstererek"
+    },
+    {
+     "en": "In an email to every customer",
+     "tr": "Bütün müşterilere giden bir e-postaya"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "Amazon moved it to the shopping cart, and showed how much the card would take off the items already in it.",
+    "tr": "Amazon teklifi sepete taşıdı ve kartın sepetteki ürünlerden ne kadar düşeceğini gösterdi."
+   },
+   "result": {
+    "en": "The change was worth tens of millions of dollars in profit a year. A shopper who has just added an item has shown they intend to buy, and the offer now arrived with a concrete number attached.",
+    "tr": "Değişiklik yılda on milyonlarca dolar kâr getirdi. Sepete az önce ürün eklemiş biri almaya niyetli olduğunu göstermiştir; teklif de artık somut bir rakamla geliyordu."
+   },
+   "lesson": {
+    "en": "The same offer is worth more at the moment the customer is deciding. Where and when you say it matters as much as what you say.",
+    "tr": "Aynı teklif, müşterinin karar verdiği anda daha değerlidir. Nerede ve ne zaman söylediğin, ne söylediğin kadar önemlidir."
+   },
+   "caveat": {
+    "en": "The source gives no exact figure, and the account comes from former Amazon staff rather than from Amazon.",
+    "tr": "Kaynak kesin bir rakam vermiyor; anlatan da Amazon değil, eski Amazon çalışanları."
+   },
+   "source": "Kohavi et al., Seven Rules of Thumb for Web Site Experimenters (KDD 2014)",
+   "url": "https://exp-platform.com/Documents/2014%20experimentersRulesOfThumb.pdf"
+  },
+  {
+   "id": "w07",
+   "date": "2027-02-01",
+   "skill": "conversion",
+   "kicker": {
+    "en": "2010 · A travel site",
+    "tr": "2010 · Bir seyahat sitesi"
+   },
+   "title": {
+    "en": "The $12 million field",
+    "tr": "12 milyon dolarlık kutu"
+   },
+   "setup": {
+    "en": "A travel site's payment form asks for name, address and card details. Under Name sits one optional field: Company. Some bookings fail at payment for no visible reason, and the analytics team goes looking.",
+    "tr": "Bir seyahat sitesinin ödeme formu ad, adres ve kart bilgisi istiyor. Ad'ın altında isteğe bağlı bir alan var: Şirket. Bazı rezervasyonlar görünür bir neden olmadan ödemede başarısız oluyor; analitik ekibi nedenini aramaya koyuluyor."
+   },
+   "question": {
+    "en": "Which fix do you try first?",
+    "tr": "Önce hangi düzeltmeyi denersin?"
+   },
+   "options": [
+    {
+     "en": "Add help text explaining each field",
+     "tr": "Her alanı açıklayan yardım metni ekle"
+    },
+    {
+     "en": "Delete the optional Company field",
+     "tr": "İsteğe bağlı Şirket alanını sil"
+    },
+    {
+     "en": "Add more ways to pay",
+     "tr": "Daha fazla ödeme yöntemi ekle"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "Expedia deleted the field.",
+    "tr": "Expedia o alanı sildi."
+   },
+   "result": {
+    "en": "It was worth $12 million of profit a year. Some customers had been typing their bank's name into Company and then entering the bank's address instead of their own, so the card's address check failed and the booking died.",
+    "tr": "Bu, yılda 12 milyon dolar kâr demekti. Bazı müşteriler Şirket alanına bankalarının adını yazıyor, sonra kendi adresleri yerine bankanın adresini giriyordu; kartın adres doğrulaması tutmuyor, rezervasyon düşüyordu."
+   },
+   "lesson": {
+    "en": "An optional field is not free. Every question you ask is a chance for a customer to answer it wrongly.",
+    "tr": "İsteğe bağlı alan bedava değildir. Sorduğun her soru, müşterinin yanlış cevaplayabileceği bir yerdir."
+   },
+   "caveat": {
+    "en": "This was a fix measured before and after, not a split test, and the figure is an executive's statement to a journalist.",
+    "tr": "Bu bir bölünmüş test değil, öncesi ve sonrası ölçülen bir düzeltmeydi; rakam da bir yöneticinin gazeteciye söylediği sayı."
+   },
+   "source": "Nick Heath, ZDNet (2010)",
+   "url": "https://www.zdnet.com/article/expedia-on-how-one-extra-data-field-can-cost-12m/"
+  }
+ ]
+}

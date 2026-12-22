@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing 101: this week's case</title>
+<meta name="description" content="A real marketing decision. Make the call, then see what actually happened, with the source.">
+<meta property="og:title" content="Would you have made this call?">
+<meta property="og:description" content="A real marketing decision. Make the call, then see what actually happened.">
+<meta property="og:type" content="website">
+<style>
+  :root { --ink: #111111; --soft: #555555; --paper: #ffffff; --deep: #f0f0f0; --green: #14804f; --red: #db351c; --line: rgba(17,17,17,.18); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; }
+  .poster { font-family: "SF Compact Display", "Helvetica Neue", "Arial Narrow", Arial, sans-serif; font-stretch: condensed; font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; line-height: .92; margin: 0; overflow-wrap: break-word; }
+  .plate { background: var(--ink); color: #fff; padding: 20px 20px 18px; }
+  .plate.right { background: var(--green); }
+  .plate .bar { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; font-weight: 600; }
+  .plate a { color: #fff; }
+  .plate .where { font-size: 15px; font-weight: 600; margin: 28px 0 6px; }
+  .year { font-size: clamp(88px, 30vw, 150px); }
+  .verdict { font-size: clamp(56px, 17vw, 92px); margin-top: 28px; }
+  .body { padding: 20px; flex: 1; }
+  .question { font-size: clamp(36px, 10vw, 50px); margin: 26px 0 16px; }
+  .options { margin: 0 -20px; border-bottom: 1px solid var(--ink); }
+  .option { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 82px; padding: 10px 20px; border: 0; border-top: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: inherit; font-size: 16px; font-weight: 500; text-align: left; cursor: pointer; }
+  .option .letter { font-size: 52px; width: 32px; flex: none; }
+  .option[aria-pressed="true"] { background: var(--ink); color: #fff; font-weight: 700; }
+  .option:disabled { cursor: default; }
+  .option:disabled:not([aria-pressed="true"]) { opacity: .5; }
+  .sure { margin-top: 18px; }
+  .sure p { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+  .sure .row { display: flex; border: 1px solid var(--ink); }
+  .sure button { flex: 1; min-height: 48px; border: 0; border-left: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; }
+  .sure button:first-child { border-left: 0; }
+  .hint { color: var(--soft); font-size: 15px; margin: 16px 0 0; }
+  .did { font-size: clamp(26px, 7.4vw, 32px); line-height: 1.02; margin: 0 0 18px; }
+  .lesson { background: var(--deep); padding: 16px; margin: 18px 0; }
+  .lesson strong { display: block; font-size: 15px; margin-bottom: 6px; }
+  .caveat { color: var(--soft); font-size: 15px; }
+  .source { display: inline-block; font-size: 14px; color: var(--ink); padding: 12px 0; }
+  .pitch { border-top: 1px solid var(--ink); margin-top: 22px; padding-top: 18px; }
+  .pitch h2 { font-size: 34px; margin-bottom: 8px; }
+  .cta { display: flex; justify-content: space-between; align-items: center; min-height: 58px; padding: 0 20px; margin-top: 14px; background: var(--ink); color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; }
+  .cta.ghost { background: var(--paper); color: var(--ink); border: 1px solid var(--ink); }
+  footer { padding: 16px 20px 28px; color: var(--soft); font-size: 14px; }
+  footer a { color: var(--soft); }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: no-preference) { .reveal { animation: rise .35s ease-out; } @keyframes rise { from { opacity: 0; transform: translateY(10px); } } }
+</style>
+</head>
+<body>
+<main>
+  <header class="plate" id="plate">
+    <div class="bar"><span id="label">The weekly case</span><a id="lang" href="#"></a></div>
+    <div id="caseHead">
+      <p class="where" id="where"></p>
+      <p class="poster year" id="year"></p>
+    </div>
+    <h1 class="poster verdict" id="verdict" hidden></h1>
+  </header>
+
+  <section class="body" id="decision">
+    <p id="setup"></p>
+    <h2 class="poster question" id="question"></h2>
+    <div class="options" id="options"></div>
+    <div class="sure" id="sure" hidden>
+      <p id="sureLabel"></p>
+      <div class="row" id="sureRow"></div>
+    </div>
+    <p class="hint" id="hint"></p>
+  </section>
+
+  <section class="body reveal" id="reveal" hidden aria-live="polite">
+    <p class="poster did" id="did"></p>
+    <p id="result"></p>
+    <div class="lesson"><strong id="lessonLabel"></strong><span id="lesson"></span></div>
+    <p class="caveat" id="caveat"></p>
+    <a class="source" id="source" target="_blank" rel="noopener noreferrer"></a>
+    <div class="pitch">
+      <h2 class="poster" id="pitchTitle"></h2>
+      <p id="pitchText"></p>
+      <a class="cta" id="another" href="#"><span id="anotherText"></span><span aria-hidden="true">→</span></a>
+      <a class="cta ghost" id="home" href="./"><span id="homeText"></span><span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="body" id="problem" hidden><p id="problemText"></p></section>
+
+  <footer><span id="foot"></span> · <a href="privacy.html" id="privacy"></a></footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var params = new URLSearchParams(location.search);
+  var tr = (params.get("lang") || navigator.language || "en").toLowerCase().indexOf("tr") === 0;
+  document.documentElement.lang = tr ? "tr" : "en";
+  var T = function (en, trText) { return tr ? trText : en; };
+  var loc = function (o) { return o ? (tr ? o.tr : o.en) : ""; };
+  var $ = function (id) { return document.getElementById(id); };
+  var set = function (id, text) { $(id).textContent = text; };
+
+  set("label", T("The weekly case", "Haftalık vaka"));
+  set("lessonLabel", T("The lesson", "Ders"));
+  set("sureLabel", T("How sure are you?", "Ne kadar eminsin?"));
+  set("hint", T("Choose before you read on. Judgment is the lesson.", "Okumadan önce seç. Ders, verdiğin karardır."));
+  set("pitchTitle", T("One case a week", "Haftada bir vaka"));
+  set("pitchText", T("Marketing 101 for iPhone: thirty real decisions in Season I, a new one every week after that, and a record of how often your call matches what happened.",
+                     "iPhone için Marketing 101: Sezon I'de otuz gerçek karar, sonrasında her hafta yeni bir vaka ve kararının gerçekte olanla ne sıklıkla örtüştüğünün kaydı."));
+  set("anotherText", T("Try another case", "Başka bir vaka dene"));
+  set("homeText", T("About the app", "Uygulama hakkında"));
+  set("foot", T("Nothing you choose here is stored or sent.", "Burada seçtiğin hiçbir şey kaydedilmez ya da gönderilmez."));
+  set("privacy", T("Privacy", "Gizlilik"));
+
+  var other = new URLSearchParams(location.search);
+  other.set("lang", tr ? "en" : "tr");
+  $("lang").href = "?" + other.toString();
+  set("lang", tr ? "English" : "Türkçe");
+
+  function fail() {
+    $("decision").hidden = true;
+    $("caseHead").hidden = true;
+    $("problem").hidden = false;
+    set("problemText", T("The case could not be loaded. Please try again in a moment.", "Vaka yüklenemedi. Lütfen biraz sonra tekrar dene."));
+  }
+
+  function released(cases) {
+    var now = new Date();
+    return cases.filter(function (c) {
+      var p = String(c.date).split("-").map(Number);
+      return p.length === 3 && new Date(p[0], p[1] - 1, p[2]) <= now;
+    }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+  }
+
+  function show(item, all) {
+    var kicker = loc(item.kicker).split(" · ");
+    set("year", kicker[0]);
+    set("where", kicker.slice(1).join(", "));
+    set("setup", loc(item.setup));
+    set("question", loc(item.question));
+    document.title = "Marketing 101: " + loc(item.title);
+
+    var picked = null;
+    var box = $("options");
+    item.options.forEach(function (option, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "option";
+      b.setAttribute("aria-pressed", "false");
+      var letter = document.createElement("span");
+      letter.className = "poster letter";
+      letter.textContent = "ABCD".charAt(i);
+      var text = document.createElement("span");
+      text.textContent = loc(option);
+      b.appendChild(letter);
+      b.appendChild(text);
+      b.addEventListener("click", function () {
+        picked = i;
+        Array.prototype.forEach.call(box.children, function (c, j) { c.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+        $("sure").hidden = false;
+        set("hint", T("Say how sure you are. Then you see what happened.", "Ne kadar emin olduğunu söyle. Sonra ne olduğunu görürsün."));
+      });
+      box.appendChild(b);
+    });
+
+    [T("A guess", "Tahmin"), T("Fairly sure", "Sanırım"), T("Certain", "Eminim")].forEach(function (label, level) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = label;
+      b.addEventListener("click", function () { reveal(level); });
+      $("sureRow").appendChild(b);
+    });
+
+    function reveal(level) {
+      if (picked === null) { return; }
+      var right = picked === item.real;
+      $("decision").hidden = true;
+      $("caseHead").hidden = true;
+      $("plate").className = right ? "plate right" : "plate";
+      var verdict = right ? T("You called it", "Bildin") : T("Most people pick that", "Çoğu kişi onu seçer");
+      if (right && level === 0) { verdict = T("A lucky guess", "Şanslı tahmin"); }
+      if (!right && level === 2) { verdict = T("Certain, and wrong", "Emindin ama yanlış"); }
+      set("verdict", verdict);
+      $("verdict").hidden = false;
+      set("did", loc(item.did));
+      set("result", loc(item.result));
+      set("lesson", loc(item.lesson));
+      set("caveat", loc(item.caveat));
+      $("caveat").hidden = !item.caveat;
+      var source = $("source");
+      if (/^https:\/\//.test(item.url)) { source.href = item.url; }
+      source.textContent = T("Source: ", "Kaynak: ") + item.source + " ↗";
+      var others = all.filter(function (c) { return c.id !== item.id; });
+      if (others.length) {
+        var next = new URLSearchParams();
+        next.set("id", others[Math.floor(Math.random() * others.length)].id);
+        if (params.get("lang")) { next.set("lang", params.get("lang")); }
+        $("another").href = "?" + next.toString();
+      } else {
+        $("another").hidden = true;
+      }
+      $("reveal").hidden = false;
+      $("verdict").setAttribute("tabindex", "-1");
+      $("verdict").focus();
+      window.scrollTo(0, 0);
+    }
+  }
+
+  fetch("weekly.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) { throw new Error("load"); } return r.json(); })
+    .then(function (feed) {
+      var open = released(feed.cases || []);
+      if (!open.length) { fail(); return; }
+      var wanted = params.get("id");
+      var item = open.filter(function (c) { return c.id === wanted; })[0] || open[0];
+      show(item, open);
+    })
+    .catch(fail);
+})();
+</script>
+</body>
+</html>
