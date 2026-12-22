@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "cases": [
   {
    "id": "w01",
@@ -375,6 +375,438 @@
    },
    "source": "Nick Heath, ZDNet (2010)",
    "url": "https://www.zdnet.com/article/expedia-on-how-one-extra-data-field-can-cost-12m/"
+  },
+  {
+   "id": "w08",
+   "date": "2027-01-11",
+   "skill": "audience",
+   "kicker": {
+    "en": "2012 · An online marketplace",
+    "tr": "2012 · Bir internet pazaryeri"
+   },
+   "title": {
+    "en": "Paying for the regulars",
+    "tr": "Müdavime reklam"
+   },
+   "setup": {
+    "en": "An online marketplace buys search ads on more than 100 million keywords. Its reports say the ads pay for themselves many times over: people click an ad, then buy. Three economists working with the company doubt the reports. For 60 days they switch the ads off in about 30% of the country and compare sales with the rest.",
+    "tr": "Bir internet pazaryeri 100 milyondan fazla anahtar kelimede arama reklamı veriyor. Raporlara göre reklamlar parasını kat kat çıkarıyor: insanlar reklama tıklıyor, sonra alışveriş yapıyor. Şirketle çalışan üç iktisatçı bu raporlardan kuşkulu. 60 gün boyunca ülkenin yaklaşık %30'unda reklamları kapatıp satışları geri kalan bölgelerle karşılaştırıyorlar."
+   },
+   "question": {
+    "en": "Whose buying do the ads actually change?",
+    "tr": "Reklamlar gerçekte kimin alışverişini değiştiriyor?"
+   },
+   "options": [
+    {
+     "en": "New customers, and people who have not bought for a long time",
+     "tr": "Yeni müşterilerin ve uzun süredir alışveriş yapmayanların"
+    },
+    {
+     "en": "Frequent buyers: they click the ads most",
+     "tr": "Sık alışveriş yapanların: reklama en çok onlar tıklıyor"
+    },
+    {
+     "en": "Everyone, about equally",
+     "tr": "Herkesin, aşağı yukarı aynı ölçüde"
+    }
+   ],
+   "real": 0,
+   "did": {
+    "en": "eBay ran the test. Without the ads, only its newest and least active customers bought less.",
+    "tr": "eBay testi yaptı. Reklamlar kapanınca yalnızca en yeni ve en az aktif müşteriler daha az alışveriş yaptı."
+   },
+   "result": {
+    "en": "Across all customers, switching the ads off made a very small difference to sales, too small to tell from zero. The ads did move people who had never bought on eBay or had been away for over a year. Frequent buyers, who made most of the clicks and so most of the bill, bought just as much without them. The usual way of counting put the return on this spending above 4,000%; the experiment put it at minus 63%. In a separate test eBay stopped advertising on searches for its own name, and 99.5% of those visits arrived anyway through the free results.",
+    "tr": "Bütün müşterilere bakıldığında reklamları kapatmanın satışa etkisi çok küçüktü, sıfırdan ayırt edilemedi. Reklamlar, eBay'den hiç alışveriş yapmamış ya da bir yıldan uzun süredir uğramamış kişileri gerçekten harekete geçiriyordu. Tıklamaların, dolayısıyla faturanın çoğunu oluşturan sık alıcılar ise reklam olmadan da aynı miktarda alışveriş yaptı. Alışılmış hesap bu harcamanın getirisini %4.000'in üstünde gösteriyordu; deney eksi %63 buldu. Ayrı bir testte eBay kendi adının geçtiği aramalarda reklam vermeyi bıraktı; o ziyaretlerin %99,5'i ücretsiz sonuçlar üzerinden yine geldi."
+   },
+   "lesson": {
+    "en": "An ad can only change the mind of someone who does not already know where to go. Loyal customers click your ad on their way in, and the report counts each one as a win. Spend where people have not met you yet, and check by switching something off.",
+    "tr": "Reklam ancak nereye gideceğini bilmeyen birinin fikrini değiştirebilir. Sadık müşteri zaten sana gelirken reklamına tıklar, rapor da bunu başarı sayar. Bütçeyi seni henüz tanımayanlara harca; işe yarayıp yaramadığını da bir şeyi kapatarak sına."
+   },
+   "caveat": {
+    "en": "eBay was already a name almost everyone knew, and the authors say that is why its ads did so little. The test measured short-term sales only.",
+    "tr": "eBay o sırada hemen herkesin bildiği bir markaydı; yazarlara göre reklamların bu kadar az işe yaramasının nedeni de buydu. Test yalnızca kısa vadeli satışı ölçtü."
+   },
+   "source": "Blake, Nosko & Tadelis, Econometrica (accepted version, 2014)",
+   "url": "https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf"
+  },
+  {
+   "id": "w09",
+   "date": "2027-01-18",
+   "skill": "copy",
+   "kicker": {
+    "en": "2020 · Two hospital systems",
+    "tr": "2020 · İki hastane ağı"
+   },
+   "title": {
+    "en": "Reserved for you",
+    "tr": "Sizin için ayrıldı"
+   },
+   "setup": {
+    "en": "Two large hospital systems want more patients to get a flu shot at their next doctor's appointment. Teams of behavioural scientists write 19 different text-message reminders. In the autumn 47,306 patients are randomly sent one of them, or nothing beyond the usual appointment reminder.",
+    "tr": "İki büyük hastane ağı, hastaların bir sonraki doktor randevusunda grip aşısı olmasını istiyor. Davranış bilimcilerden oluşan ekipler 19 farklı hatırlatma SMS'i yazıyor. Sonbaharda 47.306 hastaya rastgele bunlardan biri gönderiliyor ya da alışılmış randevu hatırlatması dışında hiçbir şey gönderilmiyor."
+   },
+   "question": {
+    "en": "Which gets the most patients vaccinated?",
+    "tr": "Hangisi en çok hastaya aşı yaptırır?"
+   },
+   "options": [
+    {
+     "en": "No extra message: the usual appointment reminder is enough",
+     "tr": "Ek mesaj yok: alışılmış randevu hatırlatması yeter"
+    },
+    {
+     "en": "A joke about spreading the flu, told by a dog to a cat, with a picture",
+     "tr": "Gribin nasıl bulaştığına dair, bir köpeğin bir kediye anlattığı resimli bir espri"
+    },
+    {
+     "en": "Two plain texts saying a flu shot has been reserved for you",
+     "tr": "Grip aşısının sizin için ayrıldığını söyleyen iki sade mesaj"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "The plain reminder won: of the 19 messages, the one that said a shot was reserved for you did best.",
+    "tr": "Sade hatırlatma kazandı: 19 mesaj içinde en iyi sonucu, aşının sizin için ayrıldığını söyleyen verdi."
+   },
+   "result": {
+    "en": "With only the usual reminder, 42% of patients got the shot. All 19 messages raised that, by 2.1 percentage points on average. The winner added 4.6 points, an 11% increase, for the price of two texts. The first, three days ahead, said it was flu season and a vaccine was available for you. The second, a day ahead, said a flu vaccine had been reserved for your appointment. Messages that sounded like what a clinic normally sends did better than surprising, casual or interactive ones. The joke was among the weakest.",
+    "tr": "Yalnızca alışılmış hatırlatmayı alan hastaların %42'si aşı oldu. 19 mesajın hepsi bu oranı yükseltti; ortalama artış 2,1 yüzde puandı. Kazanan mesaj 4,6 puan ekledi: iki SMS karşılığında %11'lik artış. Randevudan üç gün önce giden ilk mesaj grip mevsiminin geldiğini ve sizin için bir aşı bulunduğunu söylüyordu. Bir gün önce giden ikincisi, randevunuz için bir grip aşısının ayrıldığını. Bir kliniğin normalde göndereceği türden mesajlar; şaşırtıcı, samimi ya da etkileşimli olanlardan daha iyi sonuç verdi. Espri en zayıflar arasındaydı."
+   },
+   "lesson": {
+    "en": "“Reserved for you” turns an offer into something that is already yours, and people dislike leaving what is theirs unclaimed. And write in the voice the reader expects from you: plain beat clever.",
+    "tr": "“Sizin için ayrıldı” demek, teklifi zaten sana ait bir şeye çevirir; insan kendine ait olanı sahipsiz bırakmak istemez. Bir de okurun senden beklediği sesle yaz: sade olan, zekice olanı yendi."
+   },
+   "caveat": {
+    "en": "The winner is the best of 19, which flatters it: the authors' corrected estimate is 2.8 points (6.7%), and statistically the 19 messages cannot be firmly told apart. Which kinds of message work was worked out after the results were in.",
+    "tr": "Kazanan, 19 mesajın en iyisi; bu da onu olduğundan iyi gösterir: yazarların düzeltilmiş tahmini 2,8 puan (%6,7). İstatistiksel olarak 19 mesaj birbirinden kesin biçimde ayırt edilemiyor. Hangi tür mesajın işe yaradığı da sonuçlar görüldükten sonra çıkarıldı."
+   },
+   "source": "Milkman et al., Proceedings of the National Academy of Sciences (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8157982/"
+  },
+  {
+   "id": "w10",
+   "date": "2027-01-25",
+   "skill": "reach",
+   "kicker": {
+    "en": "2008 · A newspaper's website",
+    "tr": "2008 · Bir gazetenin internet sitesi"
+   },
+   "title": {
+    "en": "What gets passed on",
+    "tr": "Elden ele geçen"
+   },
+   "setup": {
+    "en": "For three months two researchers record every article that appears on a major newspaper's home page: 6,956 in all. Articles are scored for the feelings they stir and for how useful, surprising and interesting they are. Then the researchers check which ones reached the paper's list of most e-mailed stories.",
+    "tr": "İki araştırmacı üç ay boyunca büyük bir gazetenin ana sayfasına çıkan her yazıyı kaydediyor: toplam 6.956 yazı. Yazılar, uyandırdıkları duyguya ve ne kadar yararlı, şaşırtıcı ve ilginç olduklarına göre puanlanıyor. Sonra hangilerinin gazetenin “en çok e-postayla gönderilenler” listesine girdiğine bakıyorlar."
+   },
+   "question": {
+    "en": "Which kind of story is most likely to be passed on?",
+    "tr": "Hangi tür yazının başkalarına gönderilme olasılığı en yüksek?"
+   },
+   "options": [
+    {
+     "en": "One that makes readers angry",
+     "tr": "Okuru öfkelendiren yazı"
+    },
+    {
+     "en": "One that makes readers sad",
+     "tr": "Okuru hüzünlendiren yazı"
+    },
+    {
+     "en": "One that is simply pleasant and positive",
+     "tr": "Yalnızca hoş ve olumlu olan yazı"
+    }
+   ],
+   "real": 0,
+   "did": {
+    "en": "At the New York Times, anger travelled furthest. Sadness travelled least.",
+    "tr": "New York Times'ta en uzağa öfke gitti. En az yol alan hüzün oldu."
+   },
+   "result": {
+    "en": "About 20% of the articles made the most e-mailed list. With everything else held equal, a story one step (one standard deviation) angrier than average was 34% more likely to make it. One step more awe-inspiring: 30% more likely. More anxious: 21%. More positive: 13%. Sadder: 16% less likely. A step more practically useful was worth 30% too. The anger effect equalled 2.9 extra hours as the site's lead story.",
+    "tr": "Yazıların yaklaşık %20'si listeye girdi. Başka her şey eşitken, ortalamadan bir basamak (bir standart sapma) daha öfkelendirici bir yazının listeye girme olasılığı %34 daha yüksekti. Bir basamak daha hayranlık uyandıran yazıda %30, daha kaygı verende %21, daha olumlu olanda %13. Daha hüzünlü yazıda ise %16 daha düşük. Bir basamak daha yararlı olmak da %30 kazandırıyordu. Öfkenin etkisi, sitenin manşetinde fazladan 2,9 saat kalmaya denkti."
+   },
+   "lesson": {
+    "en": "People pass on what stirs them up. Anger, awe and worry make readers act; sadness makes them sit still; pleasant is not enough. If you want to be shared, be useful or be stirring.",
+    "tr": "İnsanlar kendilerini harekete geçiren şeyi paylaşır. Öfke, hayranlık ve kaygı okuru kıpırdatır; hüzün yerinde oturtur; hoş olmak yetmez. Paylaşılmak istiyorsan ya işe yara ya da kıpırdat."
+   },
+   "caveat": {
+    "en": "This is a pattern found in one newspaper's readers in 2008, sharing by e-mail; it is not an experiment, though the authors backed it with small lab studies.",
+    "tr": "Bu, 2008'de tek bir gazetenin okurlarında, e-postayla paylaşımda görülen bir örüntü; deney değil. Yazarlar bulguyu küçük laboratuvar çalışmalarıyla destekledi."
+   },
+   "source": "Berger & Milkman, Journal of Marketing Research (2011)",
+   "url": "https://jonahberger.com/wp-content/uploads/2013/02/ViralityB.pdf"
+  },
+  {
+   "id": "w11",
+   "date": "2027-02-01",
+   "skill": "offer",
+   "kicker": {
+    "en": "2015 · A software company",
+    "tr": "2015 · Bir yazılım şirketi"
+   },
+   "title": {
+    "en": "Seven days or thirty",
+    "tr": "Yedi gün mü, otuz gün mü"
+   },
+   "setup": {
+    "en": "A leading software company sells by subscription and gives every new user 30 days to try its products free. It wants to know whether 30 is the right number. For about five weeks, 337,724 new users in six markets are randomly given a trial of 7, 14 or 30 days.",
+    "tr": "Önde gelen bir yazılım şirketi ürünlerini abonelikle satıyor ve her yeni kullanıcıya 30 gün ücretsiz deneme veriyor. Şirket 30'un doğru sayı olup olmadığını öğrenmek istiyor. Yaklaşık beş hafta boyunca altı pazardaki 337.724 yeni kullanıcıya rastgele 7, 14 ya da 30 günlük deneme veriliyor."
+   },
+   "question": {
+    "en": "Which trial turns the most users into subscribers?",
+    "tr": "Hangi deneme süresi en çok kullanıcıyı aboneye çevirir?"
+   },
+   "options": [
+    {
+     "en": "7 days",
+     "tr": "7 gün"
+    },
+    {
+     "en": "14 days",
+     "tr": "14 gün"
+    },
+    {
+     "en": "30 days",
+     "tr": "30 gün"
+    }
+   ],
+   "real": 0,
+   "did": {
+    "en": "The shortest trial won.",
+    "tr": "En kısa deneme kazandı."
+   },
+   "result": {
+    "en": "With a 7-day trial 15.36% of users subscribed; with 14 days, 14.96%; with 30 days, 14.67%. In the researchers' hold-out data the 7-day trial produced 5.59% more subscribers than the 30-day one, while 14 days could not be reliably told apart from 30. The short trial worked best for beginners and students; the long one for experienced users.",
+    "tr": "7 günlük denemede kullanıcıların %15,36'sı abone oldu; 14 günde %14,96'sı, 30 günde %14,67'si. Araştırmacıların sınama için ayırdığı veride 7 günlük deneme, 30 günlüğe göre %5,59 daha fazla abone getirdi; 14 gün ise 30 günden güvenilir biçimde ayırt edilemedi. Kısa deneme en çok yeni başlayanlarda ve öğrencilerde işe yaradı; uzun deneme ise deneyimli kullanıcılarda."
+   },
+   "lesson": {
+    "en": "A longer trial is not a better offer just because it is more generous. Someone who needs the product for one job can finish that job inside a long trial and never pay. Test the length of your free offer the way you would test a price.",
+    "tr": "Uzun deneme, daha cömert diye daha iyi bir teklif değildir. Ürüne tek bir iş için ihtiyacı olan biri o işi uzun denemenin içinde bitirir ve hiç ödemez. Ücretsiz teklifinin süresini de fiyatı sınar gibi sına."
+   },
+   "caveat": {
+    "en": "One company with a near-monopoly in its category, and a difference of well under one percentage point. The figures come from the authors' 2020 working paper.",
+    "tr": "Tek bir şirket, üstelik kendi alanında neredeyse tekel; fark da bir yüzde puanın epey altında. Rakamlar yazarların 2020 tarihli çalışma metninden."
+   },
+   "source": "Yoganarasimhan, Barzegary & Pani, Design and Evaluation of Personalized Free Trials (arXiv, 2020)",
+   "url": "https://arxiv.org/abs/2006.13420"
+  },
+  {
+   "id": "w12",
+   "date": "2027-02-08",
+   "skill": "proof",
+   "kicker": {
+    "en": "2006 · An election in Michigan",
+    "tr": "2006 · Michigan'da bir seçim"
+   },
+   "title": {
+    "en": "The neighbours will know",
+    "tr": "Komşular öğrenecek"
+   },
+   "setup": {
+    "en": "Eleven days before a primary election, researchers mail a letter to about 80,000 households; another 99,999 households get nothing. Every letter says “Do your civic duty: vote!” What follows that line differs from one letter to the next.",
+    "tr": "Bir ön seçimden on bir gün önce araştırmacılar yaklaşık 80.000 haneye mektup gönderiyor; 99.999 haneye ise hiçbir şey gitmiyor. Her mektupta “Vatandaşlık görevini yap: oy ver!” yazıyor. Bu cümleden sonrası mektuptan mektuba değişiyor."
+   },
+   "question": {
+    "en": "Which letter brings the most people to the polls?",
+    "tr": "Hangi mektup en çok kişiyi sandığa götürür?"
+   },
+   "options": [
+    {
+     "en": "A reminder of your rights and responsibilities as a citizen",
+     "tr": "Vatandaş olarak haklarını ve sorumluluklarını hatırlatan mektup"
+    },
+    {
+     "en": "A notice that researchers will check public records to see whether you vote",
+     "tr": "Araştırmacıların, oy verip vermediğine kamuya açık kayıtlardan bakacağını bildiren mektup"
+    },
+    {
+     "en": "A list showing whether you and your neighbours voted in past elections, with a promise to send an updated list after this one",
+     "tr": "Senin ve komşularının geçmiş seçimlerde oy verip vermediğini gösteren, bu seçimden sonra güncel listeyi göndereceğini söyleyen mektup"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "The neighbours letter won by a wide margin.",
+    "tr": "Komşular mektubu açık farkla kazandı."
+   },
+   "result": {
+    "en": "In households that got no letter, 29.7% voted. The civic-duty reminder raised that to 31.5%, and “you are being studied” to 32.2%. A letter listing the household's own voting record reached 34.5%. The one that added the neighbours' records reached 37.8%: 8.1 points more, at $1.93 for each extra vote. The authors put door-to-door canvassing at roughly $20 a vote.",
+    "tr": "Mektup almayan hanelerde seçmenlerin %29,7'si oy verdi. Vatandaşlık görevi hatırlatması bunu %31,5'e, “inceleniyorsunuz” mektubu %32,2'ye çıkardı. Hanenin kendi oy geçmişini listeleyen mektup %34,5'e ulaştı. Buna komşuların kayıtlarını da ekleyen mektup %37,8'e çıktı: 8,1 puan fazla; kazanılan her oy 1,93 dolara geldi. Yazarlara göre kapı kapı dolaşmanın maliyeti oy başına kabaca 20 dolar."
+   },
+   "lesson": {
+    "en": "People act differently when the people around them can see what they did. Telling someone what they ought to do moved little; showing that their neighbours would know moved a lot. Visibility is the strongest form of social proof.",
+    "tr": "İnsan, yaptığını çevresindekiler görebilecekse başka davranır. Ne yapması gerektiğini söylemek az etki etti; komşularının bileceğini göstermek çok. Görünürlük, sosyal kanıtın en güçlü hâlidir."
+   },
+   "caveat": {
+    "en": "The experiment counted votes, not resentment: it did not measure how people felt about being named to their neighbours. For a brand, that feeling is part of the cost.",
+    "tr": "Deney oyları saydı, kırgınlığı değil: insanların komşularına adlarıyla bildirilmek konusunda ne hissettiği ölçülmedi. Bir marka için o his de maliyetin parçasıdır."
+   },
+   "source": "Gerber, Green & Larimer, American Political Science Review (2008)",
+   "url": "https://isps.yale.edu/research/publications/isps08-001"
+  },
+  {
+   "id": "w13",
+   "date": "2027-02-15",
+   "skill": "audience",
+   "kicker": {
+    "en": "2013 · An online travel firm",
+    "tr": "2013 · Bir internet seyahat şirketi"
+   },
+   "title": {
+    "en": "The hotel that follows you",
+    "tr": "Peşinden gelen otel"
+   },
+   "setup": {
+    "en": "A shopper looks at a hotel on a travel site and leaves without booking. Later, on other websites, the firm can show that shopper one of two ads: a generic one with its logo and a beach, or a “dynamic” one showing the exact hotel they viewed plus three similar ones. For 21 days the firm shows one or the other at random to 77,937 people.",
+    "tr": "Bir müşteri bir seyahat sitesinde bir otele bakıyor ve rezervasyon yapmadan çıkıyor. Şirket bu kişiye sonra başka sitelerde iki reklamdan birini gösterebiliyor: logosu ve bir kumsal görseli olan genel bir reklam ya da baktığı otelin kendisini ve benzer üç oteli gösteren “dinamik” bir reklam. Şirket 21 gün boyunca 77.937 kişiye bu ikisinden birini rastgele gösteriyor."
+   },
+   "question": {
+    "en": "Which ad leads to more bookings?",
+    "tr": "Hangi reklam daha çok rezervasyon getirir?"
+   },
+   "options": [
+    {
+     "en": "The dynamic ad: it shows exactly what they were looking at",
+     "tr": "Dinamik reklam: tam olarak baktığı şeyi gösteriyor"
+    },
+    {
+     "en": "The generic brand ad",
+     "tr": "Genel marka reklamı"
+    },
+    {
+     "en": "No difference: almost nobody clicks banner ads",
+     "tr": "Fark etmez: banner reklama neredeyse kimse tıklamıyor"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "On average, the generic ad won.",
+    "tr": "Ortalamada genel reklam kazandı."
+   },
+   "result": {
+    "en": "People shown the plain brand ad were more likely to buy that day than people shown the very hotel they had looked at. The picture changed for one group: shoppers who had since visited a travel review site. For them the personalised ad no longer did worse, and it did better than the generic one on days they were also browsing travel content. Hardly anyone clicked either ad (fewer than 1 in 10,000 impressions); about 10% of these shoppers still booked within the 21 days.",
+    "tr": "Sade marka reklamını görenlerin o gün satın alma olasılığı, tam da baktıkları oteli görenlerinkinden yüksekti. Tablo bir grupta değişti: sonradan bir seyahat yorum sitesine uğramış olanlarda. Onlarda kişiye özel reklam artık geride kalmıyordu; seyahat içeriğine baktıkları günlerde genel reklamı geçiyordu. İki reklama da neredeyse hiç tıklanmadı (10.000 gösterimde 1'den az); yine de bu müşterilerin yaklaşık %10'u 21 gün içinde rezervasyon yaptı."
+   },
+   "lesson": {
+    "en": "Someone who glanced at one hotel has not yet decided what they want; a specific ad answers a question they have not asked. Match the message to how far along the person is: broad for browsers, specific for those comparing details.",
+    "tr": "Tek bir otele göz atmış biri henüz ne istediğine karar vermemiştir; ayrıntılı reklam, onun henüz sormadığı bir soruyu yanıtlar. Mesajı kişinin geldiği aşamaya uydur: göz gezdirene geniş, ayrıntıları karşılaştırana özel."
+   },
+   "caveat": {
+    "en": "One travel firm, and the paper reports the gap in a chart rather than as a single percentage. Visiting a review site is a signal the shopper chose to give, not something the experiment assigned.",
+    "tr": "Tek bir seyahat şirketi; makale farkı tek bir yüzde olarak değil, grafikle veriyor. Yorum sitesine uğramak da deneyin atadığı bir şey değil, müşterinin kendi verdiği bir işaret."
+   },
+   "source": "Lambrecht & Tucker, Journal of Marketing Research (2013)",
+   "url": "https://users.aalto.fi/~k80055/lambrechttucker2013.pdf"
+  },
+  {
+   "id": "w14",
+   "date": "2027-02-22",
+   "skill": "copy",
+   "kicker": {
+    "en": "2003 · A lender in South Africa",
+    "tr": "2003 · Güney Afrika'da bir kredi şirketi"
+   },
+   "title": {
+    "en": "A letter worth a price cut",
+    "tr": "İndirim kadar eden mektup"
+   },
+   "setup": {
+    "en": "A consumer lender mails a loan offer to 53,194 former clients. Each letter carries a randomly chosen interest rate, so the lender can see what a cheaper loan is worth. The wording and layout are varied at random too, without changing the loan itself.",
+    "tr": "Bir tüketici kredisi şirketi 53.194 eski müşterisine posta yoluyla kredi teklifi gönderiyor. Her mektupta rastgele seçilmiş bir faiz oranı var; böylece şirket ucuz kredinin ne kadar ettiğini görebiliyor. Mektubun ifadesi ve düzeni de rastgele değiştiriliyor; kredinin kendisi aynı kalıyor."
+   },
+   "question": {
+    "en": "Which change to the letter raises applications as much as cutting the interest rate by a quarter?",
+    "tr": "Mektuptaki hangi değişiklik, başvuruları faizi dörtte bir indirmek kadar artırır?"
+   },
+   "options": [
+    {
+     "en": "Comparing the rate with a competitor's rate",
+     "tr": "Faizi bir rakibin faiziyle karşılaştırmak"
+    },
+    {
+     "en": "Showing one example loan in the table instead of four",
+     "tr": "Tabloda dört yerine tek bir örnek kredi göstermek"
+    },
+    {
+     "en": "Announcing a prize draw for a mobile phone",
+     "tr": "Cep telefonu çekilişi duyurmak"
+    }
+   ],
+   "real": 1,
+   "did": {
+    "en": "The smaller table did it: one example loan instead of four.",
+    "tr": "Bunu küçük tablo başardı: dört yerine tek örnek kredi."
+   },
+   "result": {
+    "en": "Cutting the monthly interest rate by one percentage point (about 13% of the average rate) raised applications by 0.3 points; about 8.5% of clients applied. Showing a single example loan instead of four had as large an effect as cutting the rate by two points, a quarter of the price. So did leaving out suggestions for what to spend the loan on, and so did a photo of a woman on the letter. The prize draw and the comparison with competitors made no detectable difference.",
+    "tr": "Aylık faizi bir puan indirmek (ortalama faizin yaklaşık %13'ü) başvuruları 0,3 puan artırdı; müşterilerin yaklaşık %8,5'i başvuruyordu. Dört yerine tek bir örnek kredi göstermek, faizi iki puan, yani fiyatı dörtte bir indirmek kadar etki etti. Krediyi neye harcayabileceğine dair önerileri çıkarmak da, mektuba bir kadın fotoğrafı koymak da öyle. Çekiliş ve rakiplerle karşılaştırma ise ölçülebilir bir fark yaratmadı."
+   },
+   "lesson": {
+    "en": "How you present an offer can be worth as much as the offer. Before you cut the price, cut the clutter: fewer options on the page did the work of a 25% discount.",
+    "tr": "Teklifi nasıl sunduğun, teklifin kendisi kadar edebilir. Fiyatı kırmadan önce kalabalığı kır: sayfada daha az seçenek, %25'lik bir indirimin işini gördü."
+   },
+   "caveat": {
+    "en": "With this many variations tested at once, one could look significant by chance, as the authors say themselves, and they could not predict in advance which changes would work. The clients were past borrowers of one lender. Figures are from the 2009 working-paper version of the study.",
+    "tr": "Bu kadar çok değişiklik aynı anda sınanınca biri şans eseri anlamlı çıkabilir; bunu yazarlar da söylüyor. Hangi değişikliğin işe yarayacağını önceden kestiremediler. Müşteriler tek bir şirketin eski borçlularıydı. Rakamlar çalışmanın 2009 tarihli çalışma metni sürümünden."
+   },
+   "source": "Bertrand, Karlan, Mullainathan, Shafir & Zinman, Yale Economic Growth Center Discussion Paper 968 (2009)",
+   "url": "https://ageconsearch.umn.edu/record/47038/files/cdp968.pdf"
+  },
+  {
+   "id": "w15",
+   "date": "2027-03-01",
+   "skill": "reach",
+   "kicker": {
+    "en": "2007 · A national retailer",
+    "tr": "2007 · Ülke çapında bir perakendeci"
+   },
+   "title": {
+    "en": "The ads nobody clicked",
+    "tr": "Kimsenin tıklamadığı reklam"
+   },
+   "setup": {
+    "en": "A retailer with stores across the country and a website runs two weeks of display ads on a big web portal. Of the people who see the ads, 7.2% click at least once; 0.28% of the ads shown are clicked. The retailer and the portal match 1.6 million customers and keep 19% of them from seeing the ads, so the two groups' purchases can be compared.",
+    "tr": "Ülke çapında mağazaları ve bir internet sitesi olan bir perakendeci, büyük bir portalda iki hafta görüntülü reklam yayınlıyor. Reklamı görenlerin %7,2'si en az bir kez tıklıyor; gösterilen reklamların %0,28'ine tıklanıyor. Perakendeci ile portal 1,6 milyon müşteriyi eşleştiriyor ve %19'una reklamları hiç göstermiyor; böylece iki grubun alışverişi karşılaştırılabiliyor."
+   },
+   "question": {
+    "en": "Where does the extra revenue from the ads come from?",
+    "tr": "Reklamların getirdiği ek gelir nereden geliyor?"
+   },
+   "options": [
+    {
+     "en": "Mostly from people who clicked, buying online",
+     "tr": "Çoğunlukla tıklayıp internetten alanlardan"
+    },
+    {
+     "en": "Nowhere: with so few clicks the ads did nothing measurable",
+     "tr": "Hiçbir yerden: bu kadar az tıklamayla reklamlar ölçülebilir bir şey yapmadı"
+    },
+    {
+     "en": "Mostly from people who never clicked, buying in the stores",
+     "tr": "Çoğunlukla hiç tıklamayıp mağazadan alanlardan"
+    }
+   ],
+   "real": 2,
+   "did": {
+    "en": "Yahoo! and the retailer compared the two groups. The sales were in the stores, among people who had only seen the ads.",
+    "tr": "Yahoo! ile perakendeci iki grubu karşılaştırdı. Satışlar mağazalardaydı; reklamı yalnızca görmüş olanlardan geliyordu."
+   },
+   "result": {
+    "en": "Customers shown the ads spent about 5% more during the campaign. Of that increase, 93% came through physical stores rather than the website, and 78% came from people who saw the ads and never clicked one. Counting this campaign and a shorter follow-up, the extra revenue was more than seven times what the ads cost.",
+    "tr": "Reklamı gören müşteriler kampanya boyunca yaklaşık %5 daha fazla harcadı. Bu artışın %93'ü internet sitesinden değil mağazalardan geldi; %78'i de reklamı görüp hiç tıklamayanlardan. Bu kampanya ile ardından gelen daha kısa kampanya birlikte sayıldığında ek gelir, reklam maliyetinin yedi katından fazlaydı."
+   },
+   "lesson": {
+    "en": "A click measures who was curious on the spot, not who bought. Most of what an ad does happens later and somewhere else. Judge a channel by comparing the sales of people who saw it with the sales of people who did not.",
+    "tr": "Tıklama, o an kimin merak ettiğini ölçer; kimin aldığını değil. Bir reklamın yaptığı işin çoğu sonra ve başka yerde olur. Bir kanalı, onu görenlerin satışını görmeyenlerinkiyle karşılaştırarak değerlendir."
+   },
+   "caveat": {
+    "en": "The estimate is noisy even with 1.6 million people: the first campaign's extra revenue could plausibly be anywhere from about 0.6 to 6 times its cost. Everyone in the study was already a customer of the retailer.",
+    "tr": "1,6 milyon kişiyle bile tahmin oynak: ilk kampanyanın ek geliri, maliyetinin yaklaşık 0,6 katı ile 6 katı arasında herhangi bir yerde olabilir. Çalışmadaki herkes zaten perakendecinin müşterisiydi."
+   },
+   "source": "Lewis & Reiley, Online Ads and Offline Sales (working paper, 2013)",
+   "url": "https://www.davidreiley.com/papers/OnlineAdsOfflineSales.pdf"
   }
  ]
 }
